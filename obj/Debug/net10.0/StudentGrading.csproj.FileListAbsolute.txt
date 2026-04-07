@@ -1,0 +1,14 @@
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\bin\Debug\net10.0\StudentGrading.exe
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\bin\Debug\net10.0\StudentGrading.deps.json
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\bin\Debug\net10.0\StudentGrading.runtimeconfig.json
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\bin\Debug\net10.0\StudentGrading.dll
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\bin\Debug\net10.0\StudentGrading.pdb
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\StudentGrading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\StudentGrading.AssemblyInfoInputs.cache
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\StudentGrading.AssemblyInfo.cs
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\StudentGrading.csproj.CoreCompileInputs.cache
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\StudentGrading.dll
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\refint\StudentGrading.dll
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\StudentGrading.pdb
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\StudentGrading.genruntimeconfig.cache
+C:\Users\matth\Documents\VSCode\C#\MS Learn\StudentGrading\obj\Debug\net10.0\ref\StudentGrading.dll
